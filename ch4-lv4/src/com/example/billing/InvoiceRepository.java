@@ -28,7 +28,7 @@ public class InvoiceRepository {
             ps.setDate(4, java.sql.Date.valueOf(invoice.getDueDate()));
             ps.setString(5, invoice.getStatus());
             ps.executeUpdate();
-            log.info("[JDBC] INSERT 開始: invoiceId=" + invoice.getInvoiceId());
+
         } catch (SQLException e) {
             throw new RuntimeException("INSERT 失敗: " + invoice.getInvoiceId(), e);
         }
